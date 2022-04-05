@@ -1,0 +1,1 @@
+http://us2.jdk5.com/downloads/java_mt_download/nda_2
