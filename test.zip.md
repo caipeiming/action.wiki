@@ -1,1 +1,1 @@
-http://us2.jdk5.com/downloads/test.zip
+https://download.cpming3.workers.dev/test.zip?url=VYDuwviSnlmeuQ3clRnRyUyckF2bs52dvRmRyUSbvNmL1sGZq5iMzVnRyUiRyUSQzUCc0RHa
