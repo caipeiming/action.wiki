@@ -1,1 +1,1 @@
-https://download.cpming3.workers.dev/test.zip?url=VYDuwviSnlmeuQ3clRnRyUyckF2bs52dvRmRyUSbvNmL1sGZq5iMzVnRyUiRyUSQzUCc0RHa
+https://download.jdk5.workers.dev/test.zip?url=VYDuwviSnlmeuQ3clRnRyUyckF2bs52dvRmRyUSbvNmL1sGZq5iMzVnRyUiRyUSQzUCc0RHa
